@@ -1,0 +1,23 @@
+# Core dependencies
+pathlib2>=2.3.5
+
+# AI and OpenAI integration
+openai>=1.0.0
+
+# File content extraction
+PyMuPDF>=1.23.0
+python-docx>=0.8.11
+easyocr>=1.6.2
+Pillow>=9.5.0
+
+# Web server
+Flask>=2.3.0
+flask-cors>=4.0.0
+
+# Optional: FastAPI alternative (commented out)
+# fastapi>=0.100.0
+# uvicorn>=0.22.0
+# websockets>=11.0
+
+# Development dependencies
+python-dotenv>=1.0.0
