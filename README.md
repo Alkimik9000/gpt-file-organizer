@@ -1,5 +1,11 @@
 # AI File Organizer 🗂️
 
+![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/flask-2.0%2B-black?logo=flask)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Last Commit](https://img.shields.io/github/last-commit/alkimik9000/ai-file-organizer)
+![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)
+
 An intelligent Python application that organizes your file system using AI-powered classification. The tool analyzes file contents, suggests meaningful names and folder structures, and provides a beautiful web interface for monitoring progress. All changes are reversible!
 
 📚 **[View Complete Project Specification](docs/cursor_resources.md)** - Comprehensive documentation including architecture, data models, and implementation guidelines.
